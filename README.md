@@ -1,22 +1,22 @@
+### Hi, I'm Vihar 👋
 
-<h1 align="center">Hi 👋, I'm Vihar N</h1>
-<h3 align="center">A passionate Web developer and Blockchain Enthusiast pursuing my CSE from PES UNIVERSITY</h3>
+**Data engineer for building energy.** I turn building management system (BMS) data into energy savings: CDC pipelines, reporting databases, energy analytics and AI tools for facility teams. Based in Bengaluru.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=viharnani&label=Profile%20views&color=0e75b6&style=flat" alt="viharnani" /> </p>
+🌐 **Portfolio:** [viharnani.github.io](https://viharnani.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/vihar001/) · 📫 viharvihar18@gmail.com
 
-- 📫 reach me **viharvihar18@gmail.com**
+#### What I'm building
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/vihar001/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/vihar001/" height="30" width="40" /></a>
-<a href="https://instagram.com/viharnani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="viharnani" height="30" width="40" /></a>
-<a href="https://leetcode.com/viharvihar18/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="vihar" height="30" width="40" /></a>
-</p>
+| Project | What it does | |
+|---|---|---|
+| [Ghost in the Plant Room](https://github.com/viharnani/ghost-in-the-plant-room) | Resurrects a dead 1998 building controller: decodes cryptic BMS points and catches HVAC energy waste in ₹. Kiroween 2026. | [Live demo](https://viharnani.github.io/ghost-in-the-plant-room/) · [Video](https://youtu.be/Gn65Ps9mi9c) |
+| [PlantLink](https://github.com/viharnani/plantlink) | BACnet MS/TP for QNX 8.0, an open-source port with an [upstream PR to bacnet-stack](https://github.com/bacnet-stack/bacnet-stack/pull/1644). QNX Global Hackathon 2026. | [Video](https://youtu.be/tQGJDAzpM4s) |
+| [Plant Room](https://github.com/viharnani/plant-room) | AI agent that turns BMS alarms into priced, de-duplicated Jira work orders (Rovo + MCP). Codegeist 2026. | |
+| [Bolo Khata](https://github.com/viharnani/bolo-khata) | Voice-first credit ledger for kirana shops, in Hindi and English. Scaler × Wispr Flow. | |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+#### Open source
+- **Apache Superset**: [PR #43238](https://github.com/apache/superset/pull/43238) merged (bar-chart stacked value labels)
+- **bacnet-stack**: [PR #1644](https://github.com/bacnet-stack/bacnet-stack/pull/1644), QNX 8.0 port of BACnet MS/TP
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=viharnani&show_icons=true&locale=en" alt="viharnani" /></p>
+#### Tools I use
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=viharnani&" alt="viharnani" /></p>
-
+PostgreSQL · MySQL · Debezium · Kafka Connect · Apache Superset · Python · TypeScript · React · Node.js · C · Docker · BACnet · Modbus
